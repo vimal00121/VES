@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<?mso-application progid="Excel.Sheet"?>
+<Workbook xmlns="urn:schemas-microsoft-com:office:spreadsheet"
+ xmlns:ss="urn:schemas-microsoft-com:office:spreadsheet">
+<Styles>
+ <Style ss:ID="hdr"><Font ss:Bold="1"/><Interior ss:Color="#DDEBF7" ss:Pattern="Solid"/><Alignment ss:Vertical="Center" ss:WrapText="1"/></Style>
+ <Style ss:ID="note"><Font ss:Italic="1" ss:Color="#555555"/></Style>
+ <Style ss:ID="title"><Font ss:Bold="1" ss:Size="14"/></Style>
+</Styles>
+<Worksheet ss:Name="Cover">
+ <Table>
+  <Row><Cell ss:StyleID="title"><Data ss:Type="String">Data and Evidence Workbook - VES Groups Collaboration 2026</Data></Cell></Row>
+  <Row><Cell><Data ss:Type="String">Prepared by: Vimal Shingala, MSc Automotive Engineering (Distinction), AMIMechE, Six Sigma Green Belt</Data></Cell></Row>
+  <Row><Cell><Data ss:Type="String">Remote Industrial Engineering Collaboration - 2026. Virrudheeswara Engineering Services (VES Groups), Tamil Nadu, India.</Data></Cell></Row>
+  <Row><Cell ss:StyleID="note"><Data ss:Type="String">Status: DRAFT FOR COMPANY VERIFICATION. All sheets are blank templates for genuine company data. No historical data is included.</Data></Cell></Row>
+  <Row/>
+  <Row><Cell ss:StyleID="note"><Data ss:Type="String">Data rules: never enter estimated values without labelling them ESTIMATE; never present simulated values as company data; only calculate percentages or improvements when both baseline and post-implementation records exist.</Data></Cell></Row>
+  <Row/>
+  <Row><Cell><Data ss:Type="String">Sheets: 1 Coating Parameters | 2 Coating Thickness | 3 Coating Before-After | 4 Drilling Position | 5 Drilling Before-After | 6 Die-wise Matrix | 7 Casting Traceability | 8 Evidence Tracker</Data></Cell></Row>
+ </Table>
+</Worksheet>
+<Worksheet ss:Name="Coating Parameters">
+ <Table>
+  <Row><Cell ss:StyleID="hdr"><Data ss:Type="String">Date</Data></Cell><Cell ss:StyleID="hdr"><Data ss:Type="String">Batch / lot</Data></Cell><Cell ss:StyleID="hdr"><Data ss:Type="String">Operator / shift</Data></Cell><Cell ss:StyleID="hdr"><Data ss:Type="String">Cleaning method and time</Data></Cell><Cell ss:StyleID="hdr"><Data ss:Type="String">Coating media concentration</Data></Cell><Cell ss:StyleID="hdr"><Data ss:Type="String">Media temp (C)</Data></Cell><Cell ss:StyleID="hdr"><Data ss:Type="String">Application dwell time</Data></Cell><Cell ss:StyleID="hdr"><Data ss:Type="String">Withdrawal / application rate</Data></Cell><Cell ss:StyleID="hdr"><Data ss:Type="String">Curing temp / time</Data></Cell><Cell ss:StyleID="hdr"><Data ss:Type="String">Bath age (parts)</Data></Cell><Cell ss:StyleID="hdr"><Data ss:Type="String">Ambient T / %RH</Data></Cell><Cell ss:StyleID="hdr"><Data ss:Type="String">Substrate lot</Data></Cell><Cell ss:StyleID="hdr"><Data ss:Type="String">Notes</Data></Cell></Row>
+  <Row><Cell/><Cell/><Cell/><Cell/><Cell/><Cell/><Cell/><Cell/><Cell/><Cell/><Cell/><Cell/><Cell/></Row>
+  <Row><Cell/><Cell/><Cell/><Cell/><Cell/><Cell/><Cell/><Cell/><Cell/><Cell/><Cell/><Cell/><Cell/></Row>
+  <Row><Cell ss:StyleID="note"><Data ss:Type="String">Targets/ranges for each parameter: [ACTUAL COMPANY DATA REQUIRED]</Data></Cell></Row>
+ </Table>
+</Worksheet>
+<Worksheet ss:Name="Coating Thickness">
+ <Table>
+  <Row><Cell ss:StyleID="hdr"><Data ss:Type="String">Measurement date</Data></Cell><Cell ss:StyleID="hdr"><Data ss:Type="String">Part ID</Data></Cell><Cell ss:StyleID="hdr"><Data ss:Type="String">Location ID (L1-L6)</Data></Cell><Cell ss:StyleID="hdr"><Data ss:Type="String">Required specification</Data></Cell><Cell ss:StyleID="hdr"><Data ss:Type="String">Actual thickness</Data></Cell><Cell ss:StyleID="hdr"><Data ss:Type="String">Inspection method</Data></Cell><Cell ss:StyleID="hdr"><Data ss:Type="String">Instrument calibration ref</Data></Cell><Cell ss:StyleID="hdr"><Data ss:Type="String">Inspector</Data></Cell><Cell ss:StyleID="hdr"><Data ss:Type="String">Pass / fail</Data></Cell></Row>
+  <Row><Cell/><Cell/><Cell/><Cell/><Cell/><Cell/><Cell/><Cell/><Cell/></Row>
+  <Row><Cell/><Cell/><Cell/><Cell/><Cell/><Cell/><Cell/><Cell/><Cell/></Row>
+  <Row><Cell/><Cell/><Cell/><Cell/><Cell/><Cell/><Cell/><Cell/><Cell/></Row>
+  <Row><Cell ss:StyleID="note"><Data ss:Type="String">Locations L1-L6 per the coating report figure. SIMULATED EXAMPLE (delete before use): 2026-04-01, EX-001, L3, 20-30 um, 17 um, Eddy current, CAL-EX-123, Example inspector, Fail (low) - NOT VES GROUPS DATA.</Data></Cell></Row>
+ </Table>
+</Worksheet>
+<Worksheet ss:Name="Coating Before-After">
+ <Table>
+  <Row><Cell ss:StyleID="hdr"><Data ss:Type="String">Metric</Data></Cell><Cell ss:StyleID="hdr"><Data ss:Type="String">Before (baseline)</Data></Cell><Cell ss:StyleID="hdr"><Data ss:Type="String">After (post-action)</Data></Cell><Cell ss:StyleID="hdr"><Data ss:Type="String">Change</Data></Cell><Cell ss:StyleID="hdr"><Data ss:Type="String">Data source</Data></Cell></Row>
+  <Row><Cell><Data ss:Type="String">Mean coating thickness (all locations)</Data></Cell><Cell/><Cell/><Cell><Data ss:Type="String">Do not calculate without both</Data></Cell><Cell/></Row>
+  <Row><Cell><Data ss:Type="String">Thickness spread (max-min across locations)</Data></Cell><Cell/><Cell/><Cell><Data ss:Type="String">Do not calculate without both</Data></Cell><Cell/></Row>
+  <Row><Cell><Data ss:Type="String">Proportion of readings out of specification</Data></Cell><Cell/><Cell/><Cell><Data ss:Type="String">Do not calculate without both</Data></Cell><Cell/></Row>
+  <Row><Cell><Data ss:Type="String">Rejection quantity</Data></Cell><Cell/><Cell/><Cell><Data ss:Type="String">Do not calculate without both</Data></Cell><Cell/></Row>
+  <Row><Cell><Data ss:Type="String">Rework quantity</Data></Cell><Cell/><Cell/><Cell><Data ss:Type="String">Do not calculate without both</Data></Cell><Cell/></Row>
+  <Row><Cell><Data ss:Type="String">Gauge R&amp;R result</Data></Cell><Cell/><Cell/><Cell><Data ss:Type="String">Do not calculate without both</Data></Cell><Cell/></Row>
+ </Table>
+</Worksheet>
+<Worksheet ss:Name="Drilling Position">
+ <Table>
+  <Row><Cell ss:StyleID="hdr"><Data ss:Type="String">Date</Data></Cell><Cell ss:StyleID="hdr"><Data ss:Type="String">Part ID</Data></Cell><Cell ss:StyleID="hdr"><Data ss:Type="String">Hole-position requirement</Data></Cell><Cell ss:StyleID="hdr"><Data ss:Type="String">Actual hole-position deviation</Data></Cell><Cell ss:StyleID="hdr"><Data ss:Type="String">Measurement method</Data></Cell><Cell ss:StyleID="hdr"><Data ss:Type="String">Inspector</Data></Cell><Cell ss:StyleID="hdr"><Data ss:Type="String">Pass / fail</Data></Cell></Row>
+  <Row><Cell/><Cell/><Cell/><Cell/><Cell/><Cell/><Cell/></Row>
+  <Row><Cell/><Cell/><Cell/><Cell/><Cell/><Cell/><Cell/></Row>
+  <Row><Cell/><Cell/><Cell/><Cell/><Cell/><Cell/><Cell/></Row>
+ </Table>
+</Worksheet>
+<Worksheet ss:Name="Drilling Before-After">
+ <Table>
+  <Row><Cell ss:StyleID="hdr"><Data ss:Type="String">Metric</Data></Cell><Cell ss:StyleID="hdr"><Data ss:Type="String">Before fixture</Data></Cell><Cell ss:StyleID="hdr"><Data ss:Type="String">After fixture</Data></Cell><Cell ss:StyleID="hdr"><Data ss:Type="String">Change</Data></Cell><Cell ss:StyleID="hdr"><Data ss:Type="String">Data source</Data></Cell></Row>
+  <Row><Cell><Data ss:Type="String">Number of inspected components</Data></Cell><Cell/><Cell/><Cell><Data ss:Type="String">-</Data></Cell><Cell/></Row>
+  <Row><Cell><Data ss:Type="String">Rejection quantity</Data></Cell><Cell/><Cell/><Cell><Data ss:Type="String">Do not calculate without both</Data></Cell><Cell/></Row>
+  <Row><Cell><Data ss:Type="String">Rework quantity</Data></Cell><Cell/><Cell/><Cell><Data ss:Type="String">Do not calculate without both</Data></Cell><Cell/></Row>
+  <Row><Cell><Data ss:Type="String">Mean hole-position deviation</Data></Cell><Cell/><Cell/><Cell><Data ss:Type="String">Do not calculate without both</Data></Cell><Cell/></Row>
+  <Row><Cell><Data ss:Type="String">Set-up time per component</Data></Cell><Cell/><Cell/><Cell><Data ss:Type="String">Do not calculate without both</Data></Cell><Cell/></Row>
+  <Row><Cell><Data ss:Type="String">Repeatability observation (spread over re-clamps)</Data></Cell><Cell/><Cell/><Cell><Data ss:Type="String">Do not calculate without both</Data></Cell><Cell/></Row>
+ </Table>
+</Worksheet>
+<Worksheet ss:Name="Die-wise Matrix">
+ <Table>
+  <Row><Cell ss:StyleID="hdr"><Data ss:Type="String">Die number</Data></Cell><Cell ss:StyleID="hdr"><Data ss:Type="String">Total components inspected</Data></Cell><Cell ss:StyleID="hdr"><Data ss:Type="String">Porosity defects</Data></Cell><Cell ss:StyleID="hdr"><Data ss:Type="String">Defect %</Data></Cell><Cell ss:StyleID="hdr"><Data ss:Type="String">Defect location</Data></Cell><Cell ss:StyleID="hdr"><Data ss:Type="String">Defect class (P-G/P-S/P-B/P-I/P-U)</Data></Cell><Cell ss:StyleID="hdr"><Data ss:Type="String">Root cause confirmed by supplier</Data></Cell><Cell ss:StyleID="hdr"><Data ss:Type="String">Corrective action</Data></Cell><Cell ss:StyleID="hdr"><Data ss:Type="String">Verification status</Data></Cell></Row>
+  <Row><Cell><Data ss:Type="String">11</Data></Cell><Cell/><Cell/><Cell/><Cell/><Cell/><Cell/><Cell/><Cell/></Row>
+  <Row><Cell><Data ss:Type="String">12</Data></Cell><Cell/><Cell/><Cell/><Cell/><Cell/><Cell/><Cell/><Cell/></Row>
+  <Row><Cell><Data ss:Type="String">13</Data></Cell><Cell/><Cell/><Cell/><Cell/><Cell/><Cell/><Cell/><Cell/></Row>
+  <Row><Cell><Data ss:Type="String">14</Data></Cell><Cell/><Cell/><Cell/><Cell/><Cell/><Cell/><Cell/><Cell/></Row>
+  <Row><Cell ss:StyleID="note"><Data ss:Type="String">All entries require company evidence. [ACTUAL COMPANY DATA REQUIRED]</Data></Cell></Row>
+ </Table>
+</Worksheet>
+<Worksheet ss:Name="Casting Traceability">
+ <Table>
+  <Row><Cell ss:StyleID="hdr"><Data ss:Type="String">Casting ID</Data></Cell><Cell ss:StyleID="hdr"><Data ss:Type="String">Batch</Data></Cell><Cell ss:StyleID="hdr"><Data ss:Type="String">Die</Data></Cell><Cell ss:StyleID="hdr"><Data ss:Type="String">Cavity / position</Data></Cell><Cell ss:StyleID="hdr"><Data ss:Type="String">Pour date / shift</Data></Cell><Cell ss:StyleID="hdr"><Data ss:Type="String">Pour temp (C)</Data></Cell><Cell ss:StyleID="hdr"><Data ss:Type="String">Defect class</Data></Cell><Cell ss:StyleID="hdr"><Data ss:Type="String">Defect location ref</Data></Cell><Cell ss:StyleID="hdr"><Data ss:Type="String">Disposition</Data></Cell></Row>
+  <Row><Cell/><Cell/><Cell/><Cell/><Cell/><Cell/><Cell/><Cell/><Cell/></Row>
+  <Row><Cell/><Cell/><Cell/><Cell/><Cell/><Cell/><Cell/><Cell/><Cell/></Row>
+  <Row><Cell/><Cell/><Cell/><Cell/><Cell/><Cell/><Cell/><Cell/><Cell/></Row>
+ </Table>
+</Worksheet>
+<Worksheet ss:Name="Evidence Tracker">
+ <Table>
+  <Row><Cell ss:StyleID="hdr"><Data ss:Type="String">Evidence ref</Data></Cell><Cell ss:StyleID="hdr"><Data ss:Type="String">Item</Data></Cell><Cell ss:StyleID="hdr"><Data ss:Type="String">Owner</Data></Cell><Cell ss:StyleID="hdr"><Data ss:Type="String">Requested date</Data></Cell><Cell ss:StyleID="hdr"><Data ss:Type="String">Received date</Data></Cell><Cell ss:StyleID="hdr"><Data ss:Type="String">Status</Data></Cell><Cell ss:StyleID="hdr"><Data ss:Type="String">Use in application</Data></Cell></Row>
+  <Row><Cell><Data ss:Type="String">E1</Data></Cell><Cell><Data ss:Type="String">Portfolio + project reports</Data></Cell><Cell><Data ss:Type="String">Me</Data></Cell><Cell><Data ss:Type="String">-</Data></Cell><Cell><Data ss:Type="String">-</Data></Cell><Cell><Data ss:Type="String">Draft complete</Data></Cell><Cell><Data ss:Type="String">Yes</Data></Cell></Row>
+  <Row><Cell><Data ss:Type="String">E2</Data></Cell><Cell><Data ss:Type="String">Meeting records (dates, attendees, agendas)</Data></Cell><Cell><Data ss:Type="String">Me / VES</Data></Cell><Cell/><Cell/><Cell><Data ss:Type="String">Open</Data></Cell><Cell><Data ss:Type="String">Yes</Data></Cell></Row>
+  <Row><Cell><Data ss:Type="String">E3</Data></Cell><Cell><Data ss:Type="String">Template A letter</Data></Cell><Cell><Data ss:Type="String">VES</Data></Cell><Cell/><Cell/><Cell><Data ss:Type="String">Open</Data></Cell><Cell><Data ss:Type="String">Yes</Data></Cell></Row>
+  <Row><Cell><Data ss:Type="String">E4</Data></Cell><Cell><Data ss:Type="String">Template B x3 (contribution confirmations)</Data></Cell><Cell><Data ss:Type="String">VES</Data></Cell><Cell/><Cell/><Cell><Data ss:Type="String">Open</Data></Cell><Cell><Data ss:Type="String">Yes</Data></Cell></Row>
+  <Row><Cell><Data ss:Type="String">E5</Data></Cell><Cell><Data ss:Type="String">Template C x3 (implementation confirmations)</Data></Cell><Cell><Data ss:Type="String">VES</Data></Cell><Cell/><Cell/><Cell><Data ss:Type="String">Open</Data></Cell><Cell><Data ss:Type="String">Yes</Data></Cell></Row>
+  <Row><Cell><Data ss:Type="String">E6</Data></Cell><Cell><Data ss:Type="String">Template D technical reviewer comments</Data></Cell><Cell><Data ss:Type="String">VES</Data></Cell><Cell/><Cell/><Cell><Data ss:Type="String">Open</Data></Cell><Cell><Data ss:Type="String">Yes</Data></Cell></Row>
+  <Row><Cell><Data ss:Type="String">E7</Data></Cell><Cell><Data ss:Type="String">Template E authenticity register</Data></Cell><Cell><Data ss:Type="String">Joint</Data></Cell><Cell/><Cell/><Cell><Data ss:Type="String">Open</Data></Cell><Cell><Data ss:Type="String">Yes</Data></Cell></Row>
+  <Row><Cell><Data ss:Type="String">E8</Data></Cell><Cell><Data ss:Type="String">Historical measurement / defect data</Data></Cell><Cell><Data ss:Type="String">VES</Data></Cell><Cell/><Cell/><Cell><Data ss:Type="String">Open</Data></Cell><Cell><Data ss:Type="String">If permitted</Data></Cell></Row>
+  <Row><Cell><Data ss:Type="String">E9</Data></Cell><Cell><Data ss:Type="String">Post-implementation validation data</Data></Cell><Cell><Data ss:Type="String">VES</Data></Cell><Cell/><Cell/><Cell><Data ss:Type="String">Open</Data></Cell><Cell><Data ss:Type="String">If available</Data></Cell></Row>
+  <Row><Cell><Data ss:Type="String">E10</Data></Cell><Cell><Data ss:Type="String">Fixture drawing / company-approved photo</Data></Cell><Cell><Data ss:Type="String">VES</Data></Cell><Cell/><Cell/><Cell><Data ss:Type="String">Open</Data></Cell><Cell><Data ss:Type="String">If permitted</Data></Cell></Row>
+ </Table>
+</Worksheet>
+</Workbook>

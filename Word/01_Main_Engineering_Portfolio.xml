@@ -1,0 +1,347 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<?mso-application progid="Word.Document"?>
+<w:wordDocument xmlns:w="http://schemas.microsoft.com/office/word/2003/wordml" xml:space="preserve">
+<w:styles>
+<w:style w:type="paragraph" w:styleId="Normal" w:default="on"><w:name w:val="Normal"/><w:pPr><w:spacing w:after="120"/></w:pPr><w:rPr><w:rFonts w:ascii="Calibri" w:h-ansi="Calibri"/><w:sz w:val="22"/></w:rPr></w:style>
+<w:style w:type="paragraph" w:styleId="Title"><w:name w:val="Title"/><w:pPr><w:spacing w:after="240"/></w:pPr><w:rPr><w:b/><w:sz w:val="52"/></w:rPr></w:style>
+<w:style w:type="paragraph" w:styleId="Heading1"><w:name w:val="heading 1"/><w:pPr><w:keepNext/><w:spacing w:before="280" w:after="140"/><w:outlineLvl w:val="0"/></w:pPr><w:rPr><w:b/><w:sz w:val="34"/></w:rPr></w:style>
+<w:style w:type="paragraph" w:styleId="Heading2"><w:name w:val="heading 2"/><w:pPr><w:keepNext/><w:spacing w:before="220" w:after="120"/><w:outlineLvl w:val="1"/></w:pPr><w:rPr><w:b/><w:sz w:val="28"/></w:rPr></w:style>
+<w:style w:type="paragraph" w:styleId="Heading3"><w:name w:val="heading 3"/><w:pPr><w:keepNext/><w:spacing w:before="180" w:after="100"/><w:outlineLvl w:val="2"/></w:pPr><w:rPr><w:b/><w:i/><w:sz w:val="24"/></w:rPr></w:style>
+<w:style w:type="paragraph" w:styleId="ListParagraph"><w:name w:val="List Paragraph"/><w:pPr><w:ind w:left="360"/><w:spacing w:after="80"/></w:pPr><w:rPr><w:rFonts w:ascii="Calibri" w:h-ansi="Calibri"/><w:sz w:val="22"/></w:rPr></w:style>
+<w:style w:type="paragraph" w:styleId="Quote"><w:name w:val="Quote"/><w:pPr><w:ind w:left="480"/><w:spacing w:after="120"/></w:pPr><w:rPr><w:i/><w:sz w:val="22"/></w:rPr></w:style>
+<w:style w:type="paragraph" w:styleId="DiagramNote"><w:name w:val="Diagram Note"/><w:pPr><w:ind w:left="240"/><w:spacing w:before="80" w:after="160"/></w:pPr><w:rPr><w:i/><w:color w:val="555555"/><w:sz w:val="20"/></w:rPr></w:style>
+<w:style w:type="table" w:styleId="TableGrid"><w:name w:val="Table Grid"/><w:tblPr><w:tblBorders><w:top w:val="single" w:sz="4" w:color="999999"/><w:left w:val="single" w:sz="4" w:color="999999"/><w:bottom w:val="single" w:sz="4" w:color="999999"/><w:right w:val="single" w:sz="4" w:color="999999"/><w:insideH w:val="single" w:sz="4" w:color="999999"/><w:insideV w:val="single" w:sz="4" w:color="999999"/></w:tblBorders></w:tblPr></w:style>
+</w:styles>
+<w:body>
+<w:p><w:pPr><w:pStyle w:val="Normal"/></w:pPr><w:r><w:t xml:space="preserve">name: "ves-portfolio-main"</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="Normal"/></w:pPr><w:r><w:t xml:space="preserve">title: "Engineering Innovation Portfolio – Remote Industrial Engineering Collaboration with VES Groups (2026)"</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="Normal"/></w:pPr><w:r><w:t xml:space="preserve">type: "text/markdown"</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="Heading1"/></w:pPr><w:r><w:t xml:space="preserve">Engineering Innovation Portfolio</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="Heading2"/></w:pPr><w:r><w:t xml:space="preserve">Remote Industrial Engineering Collaboration – 2026</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="Heading3"/></w:pPr><w:r><w:t xml:space="preserve">Virrudheeswara Engineering Services (VES Groups), Tamil Nadu, India</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="Normal"/></w:pPr><w:r><w:t xml:space="preserve">Prepared by: </w:t></w:r>
+<w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve">Vimal Shingala</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="Normal"/></w:pPr><w:r><w:t xml:space="preserve">MSc Automotive Engineering (Distinction) | AMIMechE | Six Sigma Green Belt</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="Normal"/></w:pPr><w:r><w:t xml:space="preserve">Quality Control and Inspection, Engineering / Manufacturing sector, United Kingdom</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="Normal"/></w:pPr><w:r><w:t xml:space="preserve">Portfolio status: </w:t></w:r>
+<w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve">DRAFT FOR COMPANY VERIFICATION</w:t></w:r>
+<w:r><w:t xml:space="preserve"> – REQUIRES CONFIRMATION FROM VES GROUPS]</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="Normal"/></w:pPr><w:r><w:t xml:space="preserve">Prepared in support of: UK Global Talent Visa (Exceptional Promise) application – engineering pathway assessed by the Royal Academy of Engineering (RAEng).</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="Normal"/></w:pPr><w:r><w:t xml:space="preserve">Document reference: VES-PORT-2026-01 | Revision A1 (draft)</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="Heading2"/></w:pPr><w:r><w:t xml:space="preserve">Contents</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="ListParagraph"/></w:pPr><w:r><w:t xml:space="preserve">1. </w:t></w:r><w:r><w:t xml:space="preserve">Professional introduction</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="ListParagraph"/></w:pPr><w:r><w:t xml:space="preserve">2. </w:t></w:r><w:r><w:t xml:space="preserve">Collaboration background and scope</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="ListParagraph"/></w:pPr><w:r><w:t xml:space="preserve">3. </w:t></w:r><w:r><w:t xml:space="preserve">Technical contribution and responsibilities</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="ListParagraph"/></w:pPr><w:r><w:t xml:space="preserve">4. </w:t></w:r><w:r><w:t xml:space="preserve">Project 1 – Coating thickness variation in thrust bearing MG material</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="ListParagraph"/></w:pPr><w:r><w:t xml:space="preserve">5. </w:t></w:r><w:r><w:t xml:space="preserve">Project 2 – Pneumatic jack and guide pin fixture for drilling accuracy</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="ListParagraph"/></w:pPr><w:r><w:t xml:space="preserve">6. </w:t></w:r><w:r><w:t xml:space="preserve">Project 3 – Cast-iron casting porosity investigation (VR Foundries, Dies 11–14)</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="ListParagraph"/></w:pPr><w:r><w:t xml:space="preserve">7. </w:t></w:r><w:r><w:t xml:space="preserve">Engineering tools and problem-solving methods</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="ListParagraph"/></w:pPr><w:r><w:t xml:space="preserve">8. </w:t></w:r><w:r><w:t xml:space="preserve">Implementation and validation evidence</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="ListParagraph"/></w:pPr><w:r><w:t xml:space="preserve">9. </w:t></w:r><w:r><w:t xml:space="preserve">Industrial impact assessment</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="ListParagraph"/></w:pPr><w:r><w:t xml:space="preserve">10. </w:t></w:r><w:r><w:t xml:space="preserve">Lessons learned</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="ListParagraph"/></w:pPr><w:r><w:t xml:space="preserve">11. </w:t></w:r><w:r><w:t xml:space="preserve">Limitations and evidence gaps</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="ListParagraph"/></w:pPr><w:r><w:t xml:space="preserve">12. </w:t></w:r><w:r><w:t xml:space="preserve">Supporting evidence register</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="ListParagraph"/></w:pPr><w:r><w:t xml:space="preserve">13. </w:t></w:r><w:r><w:t xml:space="preserve">Company verification requirements</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="ListParagraph"/></w:pPr><w:r><w:t xml:space="preserve">14. </w:t></w:r><w:r><w:t xml:space="preserve">Conclusion</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="Normal"/></w:pPr><w:r><w:t xml:space="preserve">Companion documents (separate canvases):</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="ListParagraph"/></w:pPr><w:r><w:t xml:space="preserve">â¢ </w:t></w:r><w:r><w:t xml:space="preserve">Project 1 Technical Report – VES-P1-2026-01</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="ListParagraph"/></w:pPr><w:r><w:t xml:space="preserve">â¢ </w:t></w:r><w:r><w:t xml:space="preserve">Project 2 Technical Report – VES-P2-2026-01</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="ListParagraph"/></w:pPr><w:r><w:t xml:space="preserve">â¢ </w:t></w:r><w:r><w:t xml:space="preserve">Project 3 Technical Report – VES-P3-2026-01</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="ListParagraph"/></w:pPr><w:r><w:t xml:space="preserve">â¢ </w:t></w:r><w:r><w:t xml:space="preserve">One-Page Executive Summary</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="ListParagraph"/></w:pPr><w:r><w:t xml:space="preserve">â¢ </w:t></w:r><w:r><w:t xml:space="preserve">Evidence Gap Assessment for the Global Talent Visa Application</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="ListParagraph"/></w:pPr><w:r><w:t xml:space="preserve">â¢ </w:t></w:r><w:r><w:t xml:space="preserve">Company Technical Confirmation Letter Templates (A–E)</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="ListParagraph"/></w:pPr><w:r><w:t xml:space="preserve">â¢ </w:t></w:r><w:r><w:t xml:space="preserve">Data and Evidence Workbook (editable tables)</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="Heading2"/></w:pPr><w:r><w:t xml:space="preserve">1. Professional Introduction</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="Normal"/></w:pPr><w:r><w:t xml:space="preserve">I am a manufacturing and quality engineering professional with approximately seven years of experience across manufacturing, quality engineering, inspection, and continuous improvement in engineering environments. I hold an MSc in Automotive Engineering (awarded with Distinction), am an Associate Member of the Institution of Mechanical Engineers (AMIMechE), and am certified as a Six Sigma Green Belt. My current role in the United Kingdom is in Quality Control and Inspection within an engineering / manufacturing environment.</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="Normal"/></w:pPr><w:r><w:t xml:space="preserve">My technical interests are manufacturing engineering, industrial problem-solving, process improvement, quality engineering, engineering innovation, and research-based manufacturing solutions. This portfolio documents one concrete expression of those interests: a remote industrial engineering collaboration with VES Groups during 2026, in which I contributed technical investigations and structured problem-solving methods to three distinct manufacturing problems.</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="Normal"/></w:pPr><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve">A note on accurate framing.</w:t></w:r>
+<w:r><w:t xml:space="preserve"> I was not an employee of, formally appointed consultant to, project director of, or sole project leader at VES Groups. The accurate description of this engagement is a </w:t></w:r>
+<w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve">Remote Industrial Engineering Collaboration – 2026</w:t></w:r>
+<w:r><w:t xml:space="preserve">: the company approached me with manufacturing problems; we held video-call technical discussions; I contributed to problem investigations and the development of engineering solutions; the company implemented the resulting recommendations with its own personnel. Wherever this portfolio separates "my contribution" from "collaboration with company personnel", that separation is deliberate and must be preserved in any verification or endorsement material.</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="Heading2"/></w:pPr><w:r><w:t xml:space="preserve">2. Collaboration Background and Scope</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="Normal"/></w:pPr><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve">Company:</w:t></w:r>
+<w:r><w:t xml:space="preserve"> Virrudheeswara Engineering Services (VES Groups), Tamil Nadu, India. Website: https://www.vesgroups.com/</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="Normal"/></w:pPr><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve">Year:</w:t></w:r>
+<w:r><w:t xml:space="preserve"> 2026.</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="Normal"/></w:pPr><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve">How the engagement arose:</w:t></w:r>
+<w:r><w:t xml:space="preserve"> I was contacted by the company regarding manufacturing-related technical problems.</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="Normal"/></w:pPr><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve">Working arrangement:</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="ListParagraph"/></w:pPr><w:r><w:t xml:space="preserve">â¢ </w:t></w:r><w:r><w:t xml:space="preserve">All engineering discussions and investigations were conducted remotely from the UK.</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="ListParagraph"/></w:pPr><w:r><w:t xml:space="preserve">â¢ </w:t></w:r><w:r><w:t xml:space="preserve">Communication took place through video-call meetings. Meeting dates, attendees and agendas: ACTUAL COMPANY DATA REQUIRED – to be listed in the evidence register].</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="ListParagraph"/></w:pPr><w:r><w:t xml:space="preserve">â¢ </w:t></w:r><w:r><w:t xml:space="preserve">I participated in technical discussions, problem investigations, and the development of engineering solutions.</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="ListParagraph"/></w:pPr><w:r><w:t xml:space="preserve">â¢ </w:t></w:r><w:r><w:t xml:space="preserve">The proposed solutions were subsequently implemented by the company: REQUIRES CONFIRMATION FROM VES GROUPS – which recommendations, implemented by whom, when].</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="Normal"/></w:pPr><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve">Scope of the collaboration – three problems investigated:</w:t></w:r>
+</w:p>
+<w:tbl><w:tblPr><w:tblStyle w:val="TableGrid"/><w:tblW w:w="5000" w:type="pct"/></w:tblPr>
+<w:tr><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve"> # </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve"> Problem </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve"> Domain </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve"> Outcome category </w:t></w:r></w:p></w:tc></w:tr>
+<w:tr><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> 1 </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> Coating thickness variation on thrust bearing MG material </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> Coating / surface engineering, quality engineering </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> Investigation framework and recommended analysis (implementation status: [REQUIRES CONFIRMATION FROM VES GROUPS]) </w:t></w:r></w:p></w:tc></w:tr>
+<w:tr><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> 2 </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> Component movement during drilling causing position offset </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> Fixture design, machining </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> Fixture concept (pneumatic jack + guide pins); implemented by the company: [REQUIRES CONFIRMATION FROM VES GROUPS] </w:t></w:r></w:p></w:tc></w:tr>
+<w:tr><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> 3 </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> Porosity in cast-iron castings from VR Foundries (Dies 11–14) </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> Supplier quality, foundry engineering </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> Die-wise investigation structure and supplier corrective-action framework (verification: [ACTUAL COMPANY DATA REQUIRED]) </w:t></w:r></w:p></w:tc></w:tr>
+</w:tbl><w:p/>
+<w:p><w:pPr><w:pStyle w:val="Normal"/></w:pPr><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve">Out of scope / not claimed:</w:t></w:r>
+<w:r><w:t xml:space="preserve"> direct line management of company personnel; authority over company processes; possession of company data beyond what the company verifies; any guarantee of outcomes.</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="Heading2"/></w:pPr><w:r><w:t xml:space="preserve">3. Technical Contribution and Responsibilities</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="Normal"/></w:pPr><w:r><w:t xml:space="preserve">My individual contribution across the three projects was consistent in kind:</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="ListParagraph"/></w:pPr><w:r><w:t xml:space="preserve">1. </w:t></w:r><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve">Problem structuring:</w:t></w:r>
+<w:r><w:t xml:space="preserve"> translating reported symptoms into engineering problem statements with defined scope, evidence requirements and measurement definitions.</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="ListParagraph"/></w:pPr><w:r><w:t xml:space="preserve">2. </w:t></w:r><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve">Root-cause methodology:</w:t></w:r>
+<w:r><w:t xml:space="preserve"> preparing fishbone (Ishikawa) candidate-cause analyses, 5-Why templates, and – where supplier processes were involved – 8D report structures for the supplier to complete.</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="ListParagraph"/></w:pPr><w:r><w:t xml:space="preserve">3. </w:t></w:r><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve">Measurement and data design:</w:t></w:r>
+<w:r><w:t xml:space="preserve"> defining measurement locations, traceability fields, monitoring sheets and comparison templates so that genuine company data, once collected, can support valid conclusions.</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="ListParagraph"/></w:pPr><w:r><w:t xml:space="preserve">4. </w:t></w:r><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve">Engineering solution development:</w:t></w:r>
+<w:r><w:t xml:space="preserve"> contributing the technical reasoning for the pneumatic clamping and guide-pin location concept (Project 2) and the analytical frameworks for Projects 1 and 3.</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="ListParagraph"/></w:pPr><w:r><w:t xml:space="preserve">5. </w:t></w:r><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve">Validation logic:</w:t></w:r>
+<w:r><w:t xml:space="preserve"> proposing validation plans, acceptance criteria structure and before/after comparison templates, keeping proposed validation strictly distinct from completed validation.</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="ListParagraph"/></w:pPr><w:r><w:t xml:space="preserve">6. </w:t></w:r><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve">Risk awareness:</w:t></w:r>
+<w:r><w:t xml:space="preserve"> preparing risk assessment structures, particularly for the pneumatic fixture.</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="Normal"/></w:pPr><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve">Jointly with company personnel:</w:t></w:r>
+<w:r><w:t xml:space="preserve"> all process knowledge, historical data, fabrication, implementation, operation and verification were performed by VES Groups (and, for Project 3, VR Foundries) personnel. Specific names, roles and dates: REQUIRES CONFIRMATION FROM VES GROUPS].</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="Heading2"/></w:pPr><w:r><w:t xml:space="preserve">4. Project 1 – Coating Thickness Variation in Thrust Bearing MG Material</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="Normal"/></w:pPr><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve">Original problem:</w:t></w:r>
+<w:r><w:t xml:space="preserve"> the company experienced coating irregularities and thickness variation on thrust bearing MG material. Full technical treatment in the Project 1 Technical Report. Summary:</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="ListParagraph"/></w:pPr><w:r><w:t xml:space="preserve">â¢ </w:t></w:r><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve">Investigation performed:</w:t></w:r>
+<w:r><w:t xml:space="preserve"> a DMAIC-based root-cause investigation framework was prepared; a fishbone analysis of candidate causes (surface preparation, application parameters, substrate condition, geometry, process repeatability, measurement method) was developed; a measurement-location scheme and Gauge R&amp;R step were recommended before drawing process conclusions.</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="ListParagraph"/></w:pPr><w:r><w:t xml:space="preserve">â¢ </w:t></w:r><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve">My contribution:</w:t></w:r>
+<w:r><w:t xml:space="preserve"> framework, fishbone, measurement templates, monitoring sheet structure, CAPA structure and validation plan logic.</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="ListParagraph"/></w:pPr><w:r><w:t xml:space="preserve">â¢ </w:t></w:r><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve">Collaboration:</w:t></w:r>
+<w:r><w:t xml:space="preserve"> process knowledge and all data from company personnel.</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="ListParagraph"/></w:pPr><w:r><w:t xml:space="preserve">â¢ </w:t></w:r><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve">Solution implemented:</w:t></w:r>
+<w:r><w:t xml:space="preserve"> REQUIRES CONFIRMATION FROM VES GROUPS].</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="ListParagraph"/></w:pPr><w:r><w:t xml:space="preserve">â¢ </w:t></w:r><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve">Validation evidence available:</w:t></w:r>
+<w:r><w:t xml:space="preserve"> ACTUAL COMPANY DATA REQUIRED].</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="ListParagraph"/></w:pPr><w:r><w:t xml:space="preserve">â¢ </w:t></w:r><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve">Actual results, if verified:</w:t></w:r>
+<w:r><w:t xml:space="preserve"> ACTUAL COMPANY DATA REQUIRED] – none are claimed in this portfolio.</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="ListParagraph"/></w:pPr><w:r><w:t xml:space="preserve">â¢ </w:t></w:r><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve">Remaining evidence gaps:</w:t></w:r>
+<w:r><w:t xml:space="preserve"> historical thickness data, specification, rejection records, implementation confirmation and post-implementation data.</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="Heading2"/></w:pPr><w:r><w:t xml:space="preserve">5. Project 2 – Pneumatic Jack and Guide Pin Fixture for Drilling Accuracy</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="Normal"/></w:pPr><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve">Original problem:</w:t></w:r>
+<w:r><w:t xml:space="preserve"> component movement during drilling could cause drill-position offset and inaccurate hole positioning. Full technical treatment in the Project 2 Technical Report. Summary:</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="ListParagraph"/></w:pPr><w:r><w:t xml:space="preserve">â¢ </w:t></w:r><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve">Engineering solution considered:</w:t></w:r>
+<w:r><w:t xml:space="preserve"> a pneumatic jack to hold the component securely during drilling, with guide pins for repeatable location and alignment, on a supporting fixture structure. The engineering principles were developed separately: controlled clamping force (pneumatics), deterministic location (guide pins and datum logic), structural support and stability, and maintained tool–component relationship (drill set-up).</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="ListParagraph"/></w:pPr><w:r><w:t xml:space="preserve">â¢ </w:t></w:r><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve">Investigation performed:</w:t></w:r>
+<w:r><w:t xml:space="preserve"> failure-mechanism chain from cutting forces to position error; design considerations including clamping-force sizing, fail-safe clamping on air loss, and datum-based location.</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="ListParagraph"/></w:pPr><w:r><w:t xml:space="preserve">â¢ </w:t></w:r><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve">My contribution:</w:t></w:r>
+<w:r><w:t xml:space="preserve"> concept reasoning, functional breakdown, risk assessment structure, validation methodology and original conceptual diagrams (labelled as AI-generated conceptual illustrations, not the original VES Groups engineering drawing).</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="ListParagraph"/></w:pPr><w:r><w:t xml:space="preserve">â¢ </w:t></w:r><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve">Solution implemented:</w:t></w:r>
+<w:r><w:t xml:space="preserve"> the company introduced the pneumatic jack with guide pins: REQUIRES CONFIRMATION FROM VES GROUPS – dates, implementers, drawing record].</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="ListParagraph"/></w:pPr><w:r><w:t xml:space="preserve">â¢ </w:t></w:r><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve">Validation evidence available:</w:t></w:r>
+<w:r><w:t xml:space="preserve"> ACTUAL COMPANY DATA REQUIRED – before/after deviation, rejection, rework, set-up time].</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="ListParagraph"/></w:pPr><w:r><w:t xml:space="preserve">â¢ </w:t></w:r><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve">Actual results, if verified:</w:t></w:r>
+<w:r><w:t xml:space="preserve"> ACTUAL COMPANY DATA REQUIRED] – no improvement percentages are claimed.</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="ListParagraph"/></w:pPr><w:r><w:t xml:space="preserve">â¢ </w:t></w:r><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve">Remaining evidence gaps:</w:t></w:r>
+<w:r><w:t xml:space="preserve"> baseline and post-implementation measurements; fixture drawing/photographs released for the record; completed risk assessment.</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="Heading2"/></w:pPr><w:r><w:t xml:space="preserve">6. Project 3 – Cast-Iron Casting Porosity Investigation (VR Foundries, Dies 11–14)</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="Normal"/></w:pPr><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve">Original problem:</w:t></w:r>
+<w:r><w:t xml:space="preserve"> porosity defects were identified in cast-iron components supplied by VR Foundries, Coimbatore; Dies 11, 12, 13 and 14 were reported as most affected. Full technical treatment in the Project 3 Technical Report. Summary:</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="ListParagraph"/></w:pPr><w:r><w:t xml:space="preserve">â¢ </w:t></w:r><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve">Investigation performed:</w:t></w:r>
+<w:r><w:t xml:space="preserve"> each die investigated independently; defect classification scheme (gas / shrinkage / blowhole / inclusion / unclassified); fishbone of candidate causes (gas entrapment, mould permeability, moisture, pouring temperature and rate, venting, feeding and solidification, geometry, die condition, repeatability); interpretation logic distinguishing common-cause (shared melt/pouring practice) from die-specific (vent, condition, geometry) signatures.</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="ListParagraph"/></w:pPr><w:r><w:t xml:space="preserve">â¢ </w:t></w:r><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve">My contribution:</w:t></w:r>
+<w:r><w:t xml:space="preserve"> die-wise investigation structure, classification scheme, 8D template, traceability matrix, supplier corrective-action framework and process-control recommendations.</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="ListParagraph"/></w:pPr><w:r><w:t xml:space="preserve">â¢ </w:t></w:r><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve">Collaboration:</w:t></w:r>
+<w:r><w:t xml:space="preserve"> supplier data, root-cause analysis and corrective actions by VES Groups and VR Foundries personnel.</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="ListParagraph"/></w:pPr><w:r><w:t xml:space="preserve">â¢ </w:t></w:r><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve">Solution implemented / root causes confirmed:</w:t></w:r>
+<w:r><w:t xml:space="preserve"> REQUIRES CONFIRMATION FROM VES GROUPS] – no root cause is asserted in this portfolio.</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="ListParagraph"/></w:pPr><w:r><w:t xml:space="preserve">â¢ </w:t></w:r><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve">Validation evidence available:</w:t></w:r>
+<w:r><w:t xml:space="preserve"> ACTUAL COMPANY DATA REQUIRED].</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="ListParagraph"/></w:pPr><w:r><w:t xml:space="preserve">â¢ </w:t></w:r><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve">Actual results, if verified:</w:t></w:r>
+<w:r><w:t xml:space="preserve"> ACTUAL COMPANY DATA REQUIRED].</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="ListParagraph"/></w:pPr><w:r><w:t xml:space="preserve">â¢ </w:t></w:r><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve">Remaining evidence gaps:</w:t></w:r>
+<w:r><w:t xml:space="preserve"> die-wise defect data, supplier 8D, verification of adopted actions and any verified reduction.</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="Heading2"/></w:pPr><w:r><w:t xml:space="preserve">7. Engineering Tools and Problem-Solving Methods</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="Normal"/></w:pPr><w:r><w:t xml:space="preserve">The table distinguishes tools </w:t></w:r>
+<w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve">actually applied within this collaboration</w:t></w:r>
+<w:r><w:t xml:space="preserve"> from those </w:t></w:r>
+<w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve">recommended as analytical frameworks</w:t></w:r>
+<w:r><w:t xml:space="preserve">. DMAIC and fishbone (Ishikawa) analysis were confirmed as used in the collaboration. The remaining methods are not claimed as historically used without further confirmation: REQUIRES CONFIRMATION FROM VES GROUPS – confirm which of the "Recommended analysis framework" rows were also genuinely used].</w:t></w:r>
+</w:p>
+<w:tbl><w:tblPr><w:tblStyle w:val="TableGrid"/><w:tblW w:w="5000" w:type="pct"/></w:tblPr>
+<w:tr><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve"> Method </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve"> Status in this portfolio </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve"> Where </w:t></w:r></w:p></w:tc></w:tr>
+<w:tr><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> DMAIC </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> Applied – used to structure the investigations </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> Project 1 (framework), overall workflow </w:t></w:r></w:p></w:tc></w:tr>
+<w:tr><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> Fishbone / Ishikawa </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> Applied – used to structure candidate causes with company personnel </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> Projects 1 and 3 </w:t></w:r></w:p></w:tc></w:tr>
+<w:tr><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> PDCA </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> Recommended analysis framework </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> CAPA cycles (Projects 1–3) </w:t></w:r></w:p></w:tc></w:tr>
+<w:tr><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> 5-Why analysis </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> Recommended analysis framework </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> Projects 1 and 3 templates </w:t></w:r></w:p></w:tc></w:tr>
+<w:tr><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> Pareto analysis </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> Recommended analysis framework </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> Projects 1 and 3 </w:t></w:r></w:p></w:tc></w:tr>
+<w:tr><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> Process mapping </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> Recommended analysis framework </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> Project 1 coating flow </w:t></w:r></w:p></w:tc></w:tr>
+<w:tr><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> FMEA </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> Recommended analysis framework </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> Project 2 (fixture risk), Project 3 (supplier PFMEA) </w:t></w:r></w:p></w:tc></w:tr>
+<w:tr><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> Root Cause Analysis </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> Applied as problem-structuring method (discussion-based) </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> All projects </w:t></w:r></w:p></w:tc></w:tr>
+<w:tr><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> 8D problem-solving </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> Template prepared for supplier </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> Project 3 </w:t></w:r></w:p></w:tc></w:tr>
+<w:tr><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> MSA / Gauge R&amp;R </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> Recommended analysis framework </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> Project 1 (thickness measurement) </w:t></w:r></w:p></w:tc></w:tr>
+<w:tr><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> Process capability analysis </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> Recommended analysis framework </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> Projects 2 and 3 where suitable </w:t></w:r></w:p></w:tc></w:tr>
+<w:tr><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> CAPA </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> Framework prepared </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> Projects 1 and 3 </w:t></w:r></w:p></w:tc></w:tr>
+<w:tr><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> Standardisation and process control </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> Recommended analysis framework </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> All projects </w:t></w:r></w:p></w:tc></w:tr>
+</w:tbl><w:p/>
+<w:p><w:pPr><w:pStyle w:val="Normal"/></w:pPr><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve">Figure 4.1 – Overall DMAIC project workflow applied across the collaboration (illustrative engineering visual – generated for technical explanation).</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="DiagramNote"/></w:pPr><w:r><w:t xml:space="preserve">Diagram: the flowchart for this figure is included in the companion online portfolio version.]</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="Normal"/></w:pPr><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve">Distinction between industrial engineering improvement and research innovation.</w:t></w:r>
+<w:r><w:t xml:space="preserve"> This work is industrial engineering improvement: structured problem-solving on specific production problems, using established quality and manufacturing methods, in collaboration with a company's own engineers. It is not original research: no novel scientific hypothesis was tested, no peer-reviewed output was produced, and no generalisable new knowledge is claimed. Routine quality activities (inspection, record-keeping) are likewise not described as research. This portfolio positions the collaboration as evidence of </w:t></w:r>
+<w:r><w:rPr><w:i/></w:rPr><w:t xml:space="preserve">engineering capability, methodological rigour, and collaborative industrial contribution</w:t></w:r>
+<w:r><w:t xml:space="preserve"> – which is the appropriate framing for an Exceptional Promise application – and Section 11 of the Evidence Gap Assessment describes what further, research-grade evidence would be needed to support stronger claims.</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="Heading2"/></w:pPr><w:r><w:t xml:space="preserve">8. Implementation and Validation Evidence</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="Normal"/></w:pPr><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve">Figure 4.2 – Evidence status at a glance (template – to be confirmed by the company).</w:t></w:r>
+</w:p>
+<w:tbl><w:tblPr><w:tblStyle w:val="TableGrid"/><w:tblW w:w="5000" w:type="pct"/></w:tblPr>
+<w:tr><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve"> Project </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve"> Investigation </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve"> Recommendation made </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve"> Implemented? </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve"> Verified result? </w:t></w:r></w:p></w:tc></w:tr>
+<w:tr><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> 1 – Coating thickness </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> Framework + templates delivered </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> Yes (framework, Gauge R&amp;R, monitoring) </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> [REQUIRES CONFIRMATION FROM VES GROUPS] </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> [ACTUAL COMPANY DATA REQUIRED] </w:t></w:r></w:p></w:tc></w:tr>
+<w:tr><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> 2 – Drilling fixture </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> Concept + risk + validation plan delivered </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> Yes (pneumatic jack + guide pins) </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> [REQUIRES CONFIRMATION FROM VES GROUPS] </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> [ACTUAL COMPANY DATA REQUIRED] </w:t></w:r></w:p></w:tc></w:tr>
+<w:tr><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> 3 – Casting porosity </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> Die-wise structure + 8D issued </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> Yes (framework, recommendations) </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> [REQUIRES CONFIRMATION FROM VES GROUPS] </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> [ACTUAL COMPANY DATA REQUIRED] </w:t></w:r></w:p></w:tc></w:tr>
+</w:tbl><w:p/>
+<w:p><w:pPr><w:pStyle w:val="Normal"/></w:pPr><w:r><w:t xml:space="preserve">A recommendation is treated as implemented only with the company's confirmation of what was implemented, by whom and when. A result is treated as verified only with genuine before/after company records. No claim in this portfolio exceeds that standard.</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="Heading2"/></w:pPr><w:r><w:t xml:space="preserve">9. Industrial Impact Assessment</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="Normal"/></w:pPr><w:r><w:t xml:space="preserve">Potential impact categories (assessed qualitatively; quantification requires company data):</w:t></w:r>
+</w:p>
+<w:tbl><w:tblPr><w:tblStyle w:val="TableGrid"/><w:tblW w:w="5000" w:type="pct"/></w:tblPr>
+<w:tr><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve"> Project </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve"> Impact pathway </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve"> Quantified impact </w:t></w:r></w:p></w:tc></w:tr>
+<w:tr><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> 1 </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> Reduced scrap/rework from coating non-conformance; more reliable measurement </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> [ACTUAL COMPANY DATA REQUIRED] </w:t></w:r></w:p></w:tc></w:tr>
+<w:tr><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> 2 </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> Reduced hole-position rejections; safer, more repeatable drilling operation; set-up time reduction </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> [ACTUAL COMPANY DATA REQUIRED] </w:t></w:r></w:p></w:tc></w:tr>
+<w:tr><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> 3 </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> Reduced incoming rejects; supplier process improvement; improved traceability </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> [ACTUAL COMPANY DATA REQUIRED] </w:t></w:r></w:p></w:tc></w:tr>
+</w:tbl><w:p/>
+<w:p><w:pPr><w:pStyle w:val="Normal"/></w:pPr><w:r><w:t xml:space="preserve">No percentage improvement, cost saving, or productivity gain is claimed anywhere in this portfolio without genuine baseline and post-implementation data from the company.</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="Heading2"/></w:pPr><w:r><w:t xml:space="preserve">10. Lessons Learned</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="ListParagraph"/></w:pPr><w:r><w:t xml:space="preserve">1. </w:t></w:r><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve">Measurement before mechanism.</w:t></w:r>
+<w:r><w:t xml:space="preserve"> In Projects 1 and 3, drawing process conclusions before verifying the measurement system risks acting on measurement artefacts; the recommended Gauge R&amp;R-first sequencing reflects this.</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="ListParagraph"/></w:pPr><w:r><w:t xml:space="preserve">2. </w:t></w:r><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve">Stratification exposes patterns.</w:t></w:r>
+<w:r><w:t xml:space="preserve"> Die-wise (Project 3) and location-wise (Project 1) structuring of data turns a vague complaint into a tractable engineering question.</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="ListParagraph"/></w:pPr><w:r><w:t xml:space="preserve">3. </w:t></w:r><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve">Concepts must be proven with the company's own data.</w:t></w:r>
+<w:r><w:t xml:space="preserve"> An engineering argument, however sound, does not substitute for validated implementation evidence.</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="ListParagraph"/></w:pPr><w:r><w:t xml:space="preserve">4. </w:t></w:r><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve">Remote collaboration constraints.</w:t></w:r>
+<w:r><w:t xml:space="preserve"> Without physical presence, dependability of templates, clear traceability fields and explicit open-point tracking become the primary tools for steering work done by others.</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="ListParagraph"/></w:pPr><w:r><w:t xml:space="preserve">5. </w:t></w:r><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve">Documentation discipline.</w:t></w:r>
+<w:r><w:t xml:space="preserve"> Distinguishing verified / company-reported / proposed / illustrative content at the point of writing prevents later over-claiming – a discipline applied throughout this portfolio.</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="Heading2"/></w:pPr><w:r><w:t xml:space="preserve">11. Limitations and Evidence Gaps</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="ListParagraph"/></w:pPr><w:r><w:t xml:space="preserve">â¢ </w:t></w:r><w:r><w:t xml:space="preserve">All quantitative outcomes are open: ACTUAL COMPANY DATA REQUIRED].</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="ListParagraph"/></w:pPr><w:r><w:t xml:space="preserve">â¢ </w:t></w:r><w:r><w:t xml:space="preserve">Implementation details (what, who, when) require company confirmation: REQUIRES CONFIRMATION FROM VES GROUPS].</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="ListParagraph"/></w:pPr><w:r><w:t xml:space="preserve">â¢ </w:t></w:r><w:r><w:t xml:space="preserve">All diagrams are illustrative reconstructions, not company records.</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="ListParagraph"/></w:pPr><w:r><w:t xml:space="preserve">â¢ </w:t></w:r><w:r><w:t xml:space="preserve">The collaboration's scale (hours, number of meetings, number of company engineers involved) is not documented here: ACTUAL COMPANY DATA REQUIRED].</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="ListParagraph"/></w:pPr><w:r><w:t xml:space="preserve">â¢ </w:t></w:r><w:r><w:t xml:space="preserve">No independent recognition, endorsement, publication or award arises from this work, and none is claimed.</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="Heading2"/></w:pPr><w:r><w:t xml:space="preserve">12. Supporting Evidence Register</w:t></w:r>
+</w:p>
+<w:tbl><w:tblPr><w:tblStyle w:val="TableGrid"/><w:tblW w:w="5000" w:type="pct"/></w:tblPr>
+<w:tr><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve"> Ref </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve"> Evidence item </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve"> Owner </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve"> Status </w:t></w:r></w:p></w:tc></w:tr>
+<w:tr><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> E1 </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> This portfolio and the three project reports </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> Me (author) </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> Draft complete </w:t></w:r></w:p></w:tc></w:tr>
+<w:tr><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> E2 </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> Video-call meeting records (dates, attendees, agendas) </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> Me / VES Groups </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> [ACTUAL COMPANY DATA REQUIRED] </w:t></w:r></w:p></w:tc></w:tr>
+<w:tr><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> E3 </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> Company technical confirmation letter (Template A) </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> VES Groups </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> To be completed </w:t></w:r></w:p></w:tc></w:tr>
+<w:tr><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> E4 </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> Individual project contribution confirmations (Template B ×3) </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> VES Groups </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> To be completed </w:t></w:r></w:p></w:tc></w:tr>
+<w:tr><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> E5 </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> Project implementation confirmations (Template C ×3) </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> VES Groups </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> To be completed </w:t></w:r></w:p></w:tc></w:tr>
+<w:tr><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> E6 </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> Company technical reviewer comments (Template D) </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> VES Groups </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> To be completed </w:t></w:r></w:p></w:tc></w:tr>
+<w:tr><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> E7 </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> Evidence and document authenticity register (Template E) </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> VES Groups </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> To be completed </w:t></w:r></w:p></w:tc></w:tr>
+<w:tr><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> E8 </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> Historical measurement / defect data </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> VES Groups </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> [ACTUAL COMPANY DATA REQUIRED] </w:t></w:r></w:p></w:tc></w:tr>
+<w:tr><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> E9 </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> Post-implementation validation data </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> VES Groups </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> [ACTUAL COMPANY DATA REQUIRED] </w:t></w:r></w:p></w:tc></w:tr>
+<w:tr><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> E10 </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> Fixture drawing or company-approved photographs </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> VES Groups </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> [REQUIRES CONFIRMATION FROM VES GROUPS] </w:t></w:r></w:p></w:tc></w:tr>
+</w:tbl><w:p/>
+<w:p><w:pPr><w:pStyle w:val="Heading2"/></w:pPr><w:r><w:t xml:space="preserve">13. Company Verification Requirements</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="Normal"/></w:pPr><w:r><w:t xml:space="preserve">VES Groups is requested to verify, in the templates provided: that the collaboration took place; the actual dates; the problems investigated; my genuine technical contribution; which recommendations were implemented; who implemented them; actual observed outcomes; and whether supporting records exist. Templates A–E are provided as separate editable canvases. </w:t></w:r>
+<w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve">No template is pre-signed, and no statement implies company approval until VES Groups has reviewed and confirmed it.</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="Heading2"/></w:pPr><w:r><w:t xml:space="preserve">14. Conclusion</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="Normal"/></w:pPr><w:r><w:t xml:space="preserve">This portfolio documents a genuine remote industrial engineering collaboration in which structured engineering methods were applied to three distinct manufacturing problems at VES Groups during 2026: coating thickness variation, drilling accuracy, and casting porosity. It is deliberately evidence-led: investigation frameworks, measurement designs, solution concepts and validation logic are documented in full, while every outcome, implementation detail and diagram is either marked as requiring company confirmation or clearly labelled as illustrative. Completed with the company's verification documents and genuine performance data, this portfolio will provide a verifiable, technically credible demonstration of my engineering problem-solving capability and my potential for further contribution to UK engineering and manufacturing.</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="Normal"/></w:pPr><w:r><w:rPr><w:i/></w:rPr><w:t xml:space="preserve">All illustrative visuals in this portfolio carry the notice: "Illustrative engineering visual – generated for technical explanation. Not an original company photograph, drawing, or historical project record." All placeholders remain until genuine company records are supplied.</w:t></w:r>
+</w:p>
+</w:body></w:wordDocument>

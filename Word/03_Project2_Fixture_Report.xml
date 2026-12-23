@@ -1,0 +1,248 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<?mso-application progid="Word.Document"?>
+<w:wordDocument xmlns:w="http://schemas.microsoft.com/office/word/2003/wordml" xml:space="preserve">
+<w:styles>
+<w:style w:type="paragraph" w:styleId="Normal" w:default="on"><w:name w:val="Normal"/><w:pPr><w:spacing w:after="120"/></w:pPr><w:rPr><w:rFonts w:ascii="Calibri" w:h-ansi="Calibri"/><w:sz w:val="22"/></w:rPr></w:style>
+<w:style w:type="paragraph" w:styleId="Title"><w:name w:val="Title"/><w:pPr><w:spacing w:after="240"/></w:pPr><w:rPr><w:b/><w:sz w:val="52"/></w:rPr></w:style>
+<w:style w:type="paragraph" w:styleId="Heading1"><w:name w:val="heading 1"/><w:pPr><w:keepNext/><w:spacing w:before="280" w:after="140"/><w:outlineLvl w:val="0"/></w:pPr><w:rPr><w:b/><w:sz w:val="34"/></w:rPr></w:style>
+<w:style w:type="paragraph" w:styleId="Heading2"><w:name w:val="heading 2"/><w:pPr><w:keepNext/><w:spacing w:before="220" w:after="120"/><w:outlineLvl w:val="1"/></w:pPr><w:rPr><w:b/><w:sz w:val="28"/></w:rPr></w:style>
+<w:style w:type="paragraph" w:styleId="Heading3"><w:name w:val="heading 3"/><w:pPr><w:keepNext/><w:spacing w:before="180" w:after="100"/><w:outlineLvl w:val="2"/></w:pPr><w:rPr><w:b/><w:i/><w:sz w:val="24"/></w:rPr></w:style>
+<w:style w:type="paragraph" w:styleId="ListParagraph"><w:name w:val="List Paragraph"/><w:pPr><w:ind w:left="360"/><w:spacing w:after="80"/></w:pPr><w:rPr><w:rFonts w:ascii="Calibri" w:h-ansi="Calibri"/><w:sz w:val="22"/></w:rPr></w:style>
+<w:style w:type="paragraph" w:styleId="Quote"><w:name w:val="Quote"/><w:pPr><w:ind w:left="480"/><w:spacing w:after="120"/></w:pPr><w:rPr><w:i/><w:sz w:val="22"/></w:rPr></w:style>
+<w:style w:type="paragraph" w:styleId="DiagramNote"><w:name w:val="Diagram Note"/><w:pPr><w:ind w:left="240"/><w:spacing w:before="80" w:after="160"/></w:pPr><w:rPr><w:i/><w:color w:val="555555"/><w:sz w:val="20"/></w:rPr></w:style>
+<w:style w:type="table" w:styleId="TableGrid"><w:name w:val="Table Grid"/><w:tblPr><w:tblBorders><w:top w:val="single" w:sz="4" w:color="999999"/><w:left w:val="single" w:sz="4" w:color="999999"/><w:bottom w:val="single" w:sz="4" w:color="999999"/><w:right w:val="single" w:sz="4" w:color="999999"/><w:insideH w:val="single" w:sz="4" w:color="999999"/><w:insideV w:val="single" w:sz="4" w:color="999999"/></w:tblBorders></w:tblPr></w:style>
+</w:styles>
+<w:body>
+<w:p><w:pPr><w:pStyle w:val="Normal"/></w:pPr><w:r><w:t xml:space="preserve">name: "ves-report-project2-fixture"</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="Normal"/></w:pPr><w:r><w:t xml:space="preserve">title: "Project 2 Technical Report – Pneumatic Jack and Guide Pin Fixture for Drilling Accuracy"</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="Normal"/></w:pPr><w:r><w:t xml:space="preserve">type: "text/markdown"</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="Heading1"/></w:pPr><w:r><w:t xml:space="preserve">Project 2 Technical Report</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="Heading2"/></w:pPr><w:r><w:t xml:space="preserve">Pneumatic Jack and Guide Pin Fixture for Drilling Accuracy</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="Normal"/></w:pPr><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve">Remote Industrial Engineering Collaboration – 2026</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="Normal"/></w:pPr><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve">Virrudheeswara Engineering Services (VES Groups), Tamil Nadu, India</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="Normal"/></w:pPr><w:r><w:t xml:space="preserve">Document status: DRAFT FOR COMPANY VERIFICATION – REQUIRES CONFIRMATION FROM VES GROUPS]</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="Normal"/></w:pPr><w:r><w:t xml:space="preserve">Prepared by: Vimal Shingala, MSc Automotive Engineering (Distinction), AMIMechE, Six Sigma Green Belt</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="Normal"/></w:pPr><w:r><w:t xml:space="preserve">Report reference: VES-P2-2026-01 (proposed) | Revision: A1 (draft)</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="Heading2"/></w:pPr><w:r><w:t xml:space="preserve">Contents</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="ListParagraph"/></w:pPr><w:r><w:t xml:space="preserve">1. </w:t></w:r><w:r><w:t xml:space="preserve">Original problem description</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="ListParagraph"/></w:pPr><w:r><w:t xml:space="preserve">2. </w:t></w:r><w:r><w:t xml:space="preserve">Existing process and possible failure mechanism</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="ListParagraph"/></w:pPr><w:r><w:t xml:space="preserve">3. </w:t></w:r><w:r><w:t xml:space="preserve">Fixture design concept</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="ListParagraph"/></w:pPr><w:r><w:t xml:space="preserve">4. </w:t></w:r><w:r><w:t xml:space="preserve">Pneumatic clamping principle</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="ListParagraph"/></w:pPr><w:r><w:t xml:space="preserve">5. </w:t></w:r><w:r><w:t xml:space="preserve">Guide pin positioning principle</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="ListParagraph"/></w:pPr><w:r><w:t xml:space="preserve">6. </w:t></w:r><w:r><w:t xml:space="preserve">Engineering design considerations</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="ListParagraph"/></w:pPr><w:r><w:t xml:space="preserve">7. </w:t></w:r><w:r><w:t xml:space="preserve">Risk assessment and safety considerations</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="ListParagraph"/></w:pPr><w:r><w:t xml:space="preserve">8. </w:t></w:r><w:r><w:t xml:space="preserve">Implementation methodology</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="ListParagraph"/></w:pPr><w:r><w:t xml:space="preserve">9. </w:t></w:r><w:r><w:t xml:space="preserve">Repeatability and positional accuracy validation plan</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="ListParagraph"/></w:pPr><w:r><w:t xml:space="preserve">10. </w:t></w:r><w:r><w:t xml:space="preserve">Before-and-after comparison template</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="ListParagraph"/></w:pPr><w:r><w:t xml:space="preserve">11. </w:t></w:r><w:r><w:t xml:space="preserve">Contribution statement and evidence gaps</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="Heading2"/></w:pPr><w:r><w:t xml:space="preserve">1. Original Problem Description</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="Normal"/></w:pPr><w:r><w:t xml:space="preserve">The company reported that component movement during drilling could cause drill-position offset and inaccurate hole positioning. Component movement during drilling is a well-understood machining failure mode: cutting torque and axial thrust react on the workpiece, and if the workpiece is not fully constrained (located and clamped), it can translate, rotate or lift, producing hole-position error, poor perpendicularity, tool breakage risk and operator safety risk.</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="Normal"/></w:pPr><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve">Problem statement (draft, to be confirmed):</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="Quote"/></w:pPr><w:r><w:t xml:space="preserve">During drilling of COMPONENT – ACTUAL COMPANY DATA REQUIRED], insufficient restraint of the component allowed movement under cutting forces, contributing to hole-position deviation ACTUAL COMPANY DATA REQUIRED – measured deviation, frequency and rejection data].</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="Heading2"/></w:pPr><w:r><w:t xml:space="preserve">2. Existing Process and Possible Failure Mechanism</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="Normal"/></w:pPr><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve">Figure 2.1 – Failure mechanism chain (illustrative engineering visual – generated for technical explanation; not a verified FMEA record).</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="DiagramNote"/></w:pPr><w:r><w:t xml:space="preserve">Diagram: the flowchart for this figure is included in the companion online portfolio version.]</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="Normal"/></w:pPr><w:r><w:t xml:space="preserve">Possible contributing factors, proposed for structured evaluation (not confirmed causes): absence or inadequacy of dedicated clamping; reliance on hand holding or manual restraint; undefined locating datums; drill-point geometry and feed rate producing high thrust; fixture wear; operator technique variation. Relative contribution at VES Groups is unknown: REQUIRES CONFIRMATION FROM VES GROUPS].</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="Heading2"/></w:pPr><w:r><w:t xml:space="preserve">3. Fixture Design Concept</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="Normal"/></w:pPr><w:r><w:t xml:space="preserve">The engineering solution discussed was to introduce a </w:t></w:r>
+<w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve">pneumatic jack</w:t></w:r>
+<w:r><w:t xml:space="preserve"> to hold the component securely during drilling, with </w:t></w:r>
+<w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve">guide pins</w:t></w:r>
+<w:r><w:t xml:space="preserve"> to improve component location and alignment, supported by a fixture structure. The four functional elements and their engineering roles are deliberately separated:</w:t></w:r>
+</w:p>
+<w:tbl><w:tblPr><w:tblStyle w:val="TableGrid"/><w:tblW w:w="5000" w:type="pct"/></w:tblPr>
+<w:tr><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve"> Element </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve"> Primary function </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve"> Engineering role </w:t></w:r></w:p></w:tc></w:tr>
+<w:tr><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> Pneumatic jack (cylinder) </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> Controlled clamping force </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> Constrains the component against cutting forces; repeatable force application </w:t></w:r></w:p></w:tc></w:tr>
+<w:tr><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> Guide pins </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> Repeatable location and alignment </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> Define the component position relative to the fixture datums; eliminate set-up judgement </w:t></w:r></w:p></w:tc></w:tr>
+<w:tr><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> Fixture structure / base </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> Support and stability </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> Carries clamping and cutting loads to the machine table without deflection </w:t></w:r></w:p></w:tc></w:tr>
+<w:tr><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> Drill set-up </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> Maintain tool–component relationship </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> Jig/bush or setup control maintains drill position relative to the located component </w:t></w:r></w:p></w:tc></w:tr>
+</w:tbl><w:p/>
+<w:p><w:pPr><w:pStyle w:val="Normal"/></w:pPr><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve">Figure 2.2 – AI-GENERATED CONCEPTUAL ILLUSTRATION – NOT THE ORIGINAL VES GROUPS ENGINEERING DRAWING.</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="DiagramNote"/></w:pPr><w:r><w:t xml:space="preserve">Original vector illustration included in the companion online portfolio version.]</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="Normal"/></w:pPr><w:r><w:t xml:space="preserve">The illustration shows the principle only. It does not represent the geometry, materials, cylinder size, pin layout or drawing standards of the actual fixture: REQUIRES CONFIRMATION FROM VES GROUPS].</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="Heading2"/></w:pPr><w:r><w:t xml:space="preserve">4. Pneumatic Clamping Principle</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="Normal"/></w:pPr><w:r><w:t xml:space="preserve">A pneumatic jack provides clamping force from compressed air acting on a piston:</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="Normal"/></w:pPr><w:r><w:t xml:space="preserve">$$F_c = p \cdot A - F_{friction}$$</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="Normal"/></w:pPr><w:r><w:t xml:space="preserve">where $F_c$ is the available clamping force, $p$ the regulated air pressure, and $A$ the effective piston area. Key engineering properties relevant here:</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="ListParagraph"/></w:pPr><w:r><w:t xml:space="preserve">â¢ </w:t></w:r><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve">Repeatable force:</w:t></w:r>
+<w:r><w:t xml:space="preserve"> for a set regulator pressure, clamping force is approximately constant, unlike manual clamping, which varies with operator effort. This reduces clamping-induced variation between components.</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="ListParagraph"/></w:pPr><w:r><w:t xml:space="preserve">â¢ </w:t></w:r><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve">Fast, consistent engagement:</w:t></w:r>
+<w:r><w:t xml:space="preserve"> rapid clamp/unclamp supports cycle time and encourages consistent use by operators.</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="ListParagraph"/></w:pPr><w:r><w:t xml:space="preserve">â¢ </w:t></w:r><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve">Force control and safety:</w:t></w:r>
+<w:r><w:t xml:space="preserve"> a pressure regulator, and where appropriate a pressure switch or check valve, bound the applied force. Clamping force must exceed the maximum cutting reaction with a defined margin, while not deforming the component: ACTUAL COMPANY DATA REQUIRED – component material, section thickness, cutting parameters needed for the force calculation].</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="ListParagraph"/></w:pPr><w:r><w:t xml:space="preserve">â¢ </w:t></w:r><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve">Fail-safe consideration:</w:t></w:r>
+<w:r><w:t xml:space="preserve"> on air loss, the clamp must not release while the drill is cutting. A non-return/check valve on the supply side, or a spring-return or self-locking arrangement, should be evaluated: REQUIRES CONFIRMATION FROM VES GROUPS – to be agreed with the fixture designer].</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="Normal"/></w:pPr><w:r><w:t xml:space="preserve">Clamp point placement should react against a locator (not free span), apply force on supported material, and avoid clamping across thin sections that could distort the component and move the hole position.</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="Heading2"/></w:pPr><w:r><w:t xml:space="preserve">5. Guide Pin Positioning Principle</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="Normal"/></w:pPr><w:r><w:t xml:space="preserve">Guide pins provide deterministic location. Correctly designed, they constrain the component's degrees of freedom relative to the fixture, following classical locating principles:</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="ListParagraph"/></w:pPr><w:r><w:t xml:space="preserve">â¢ </w:t></w:r><w:r><w:t xml:space="preserve">A pin-and-hole (or diamond-pin) arrangement controls translational and rotational position so that each component presented to the drill occupies the same position, batch after batch.</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="ListParagraph"/></w:pPr><w:r><w:t xml:space="preserve">â¢ </w:t></w:r><w:r><w:t xml:space="preserve">Location should use the component's design datums (the datum system specified on the drawing) so that hole position is measured from the same references used for inspection: REQUIRES CONFIRMATION FROM VES GROUPS – datum scheme of the component].</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="ListParagraph"/></w:pPr><w:r><w:t xml:space="preserve">â¢ </w:t></w:r><w:r><w:t xml:space="preserve">One cylindrical pin plus one diamond (relieved) pin prevents over-constraint while still controlling rotation.</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="ListParagraph"/></w:pPr><w:r><w:t xml:space="preserve">â¢ </w:t></w:r><w:r><w:t xml:space="preserve">Guide pins also serve as visual and physical set-up aids: the operator cannot load the component in an ambiguous orientation.</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="Normal"/></w:pPr><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve">Figure 2.3 – Guide pin positioning and drill alignment principle (illustrative engineering visual – generated for technical explanation).</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="DiagramNote"/></w:pPr><w:r><w:t xml:space="preserve">Original vector illustration included in the companion online portfolio version.]</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="Heading2"/></w:pPr><w:r><w:t xml:space="preserve">6. Engineering Design Considerations</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="Normal"/></w:pPr><w:r><w:t xml:space="preserve">Considerations raised during technical discussion, for the fixture designer to finalise: REQUIRES CONFIRMATION FROM VES GROUPS].</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="ListParagraph"/></w:pPr><w:r><w:t xml:space="preserve">1. </w:t></w:r><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve">Clamping force sizing:</w:t></w:r>
+<w:r><w:t xml:space="preserve"> from cutting torque and thrust at the maximum intended feed; apply a safety factor (commonly ≥ 2 for dynamic cutting loads); confirm no component distortion.</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="ListParagraph"/></w:pPr><w:r><w:t xml:space="preserve">2. </w:t></w:r><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve">Locator scheme:</w:t></w:r>
+<w:r><w:t xml:space="preserve"> datums, pin diameters and wear allowance; pin hardness or replaceable bushings for wear life.</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="ListParagraph"/></w:pPr><w:r><w:t xml:space="preserve">3. </w:t></w:r><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve">Structure stiffness:</w:t></w:r>
+<w:r><w:t xml:space="preserve"> base and supports must carry clamp and cutting loads without visible deflection; resonance avoided.</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="ListParagraph"/></w:pPr><w:r><w:t xml:space="preserve">4. </w:t></w:r><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve">Ergonomics and cycle time:</w:t></w:r>
+<w:r><w:t xml:space="preserve"> single-action load/clamp/unclamp; part weight; operator reach; swarf clearance.</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="ListParagraph"/></w:pPr><w:r><w:t xml:space="preserve">5. </w:t></w:r><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve">Compressed air quality:</w:t></w:r>
+<w:r><w:t xml:space="preserve"> filtration/regulation/lubrication (FRL) unit; line pressure stability.</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="ListParagraph"/></w:pPr><w:r><w:t xml:space="preserve">6. </w:t></w:r><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve">Maintainability:</w:t></w:r>
+<w:r><w:t xml:space="preserve"> replaceable wear elements; documented periodic checks of pressure setting and pin condition.</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="ListParagraph"/></w:pPr><w:r><w:t xml:space="preserve">7. </w:t></w:r><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve">Standardisation:</w:t></w:r>
+<w:r><w:t xml:space="preserve"> fixture drawing, parts list and maintenance schedule so the design is repeatable if duplicated.</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="Heading2"/></w:pPr><w:r><w:t xml:space="preserve">7. Risk Assessment and Safety Considerations</w:t></w:r>
+</w:p>
+<w:tbl><w:tblPr><w:tblStyle w:val="TableGrid"/><w:tblW w:w="5000" w:type="pct"/></w:tblPr>
+<w:tr><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve"> # </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve"> Hazard </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve"> Potential harm </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve"> Proposed control </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve"> Status </w:t></w:r></w:p></w:tc></w:tr>
+<w:tr><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> 1 </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> Clamp release on air failure while tool rotating </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> Part ejection, tool breakage, injury </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> Check valve / self-locking design; interlock drill with clamp-pressure switch </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> Proposed – [REQUIRES CONFIRMATION FROM VES GROUPS] </w:t></w:r></w:p></w:tc></w:tr>
+<w:tr><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> 2 </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> Insufficient clamping force </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> Component movement (original failure mode) </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> Force calculation with safety factor; regulator locked at set pressure </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> Proposed </w:t></w:r></w:p></w:tc></w:tr>
+<w:tr><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> 3 </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> Excessive clamping force </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> Component distortion, hole-position error </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> Force sizing vs component stiffness; contact pads </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> Proposed </w:t></w:r></w:p></w:tc></w:tr>
+<w:tr><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> 4 </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> Entrapment / crush point at clamp </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> Hand injury </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> Guarding, two-hand or anti-tie-down consideration per local risk assessment </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> Proposed </w:t></w:r></w:p></w:tc></w:tr>
+<w:tr><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> 5 </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> Compressed air line failure </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> Whipping hose </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> FRL unit, secured lines, hose condition checks </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> Proposed </w:t></w:r></w:p></w:tc></w:tr>
+<w:tr><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> 6 </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> Swarf and coolant at fixture </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> Slips, cleaning hazards </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> Swarf clearance features, cleaning in standard work </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> Proposed </w:t></w:r></w:p></w:tc></w:tr>
+</w:tbl><w:p/>
+<w:p><w:pPr><w:pStyle w:val="Normal"/></w:pPr><w:r><w:t xml:space="preserve">A formal machine-level risk assessment by the company is required before operation: REQUIRES CONFIRMATION FROM VES GROUPS].</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="Heading2"/></w:pPr><w:r><w:t xml:space="preserve">8. Implementation Methodology</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="Normal"/></w:pPr><w:r><w:t xml:space="preserve">Proposed sequence (recommended analysis framework; actual implementation history is a company matter):</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="ListParagraph"/></w:pPr><w:r><w:t xml:space="preserve">1. </w:t></w:r><w:r><w:t xml:space="preserve">Confirm component geometry, cutting parameters and measured position deviations (baseline).</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="ListParagraph"/></w:pPr><w:r><w:t xml:space="preserve">2. </w:t></w:r><w:r><w:t xml:space="preserve">Size clamping force; select cylinder and pin scheme; agree datum scheme.</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="ListParagraph"/></w:pPr><w:r><w:t xml:space="preserve">3. </w:t></w:r><w:r><w:t xml:space="preserve">Produce fixture drawing and parts list; fabricate.</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="ListParagraph"/></w:pPr><w:r><w:t xml:space="preserve">4. </w:t></w:r><w:r><w:t xml:space="preserve">Prove-out: trial components, check clamp force, check hole position on first articles.</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="ListParagraph"/></w:pPr><w:r><w:t xml:space="preserve">5. </w:t></w:r><w:r><w:t xml:space="preserve">Standard work: operating instruction, pressure setting, maintenance and calibration schedule.</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="ListParagraph"/></w:pPr><w:r><w:t xml:space="preserve">6. </w:t></w:r><w:r><w:t xml:space="preserve">Training and supervision of operators.</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="ListParagraph"/></w:pPr><w:r><w:t xml:space="preserve">7. </w:t></w:r><w:r><w:t xml:space="preserve">Validation per Section 9.</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="Normal"/></w:pPr><w:r><w:t xml:space="preserve">Implementation steps actually completed, by whom and when: REQUIRES CONFIRMATION FROM VES GROUPS].</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="Heading2"/></w:pPr><w:r><w:t xml:space="preserve">9. Repeatability and Positional Accuracy Validation Plan</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="Normal"/></w:pPr><w:r><w:t xml:space="preserve">Proposed validation (not claimed as completed):</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="ListParagraph"/></w:pPr><w:r><w:t xml:space="preserve">â¢ </w:t></w:r><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve">Baseline:</w:t></w:r>
+<w:r><w:t xml:space="preserve"> measure hole-position deviation on a defined sample of components produced </w:t></w:r>
+<w:r><w:rPr><w:i/></w:rPr><w:t xml:space="preserve">without</w:t></w:r>
+<w:r><w:t xml:space="preserve"> the fixture, using the agreed measurement method (e.g. CMM or calibrated gauges): ACTUAL COMPANY DATA REQUIRED].</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="ListParagraph"/></w:pPr><w:r><w:t xml:space="preserve">â¢ </w:t></w:r><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve">Post-implementation:</w:t></w:r>
+<w:r><w:t xml:space="preserve"> measure the same characteristics on components produced </w:t></w:r>
+<w:r><w:rPr><w:i/></w:rPr><w:t xml:space="preserve">with</w:t></w:r>
+<w:r><w:t xml:space="preserve"> the fixture, same method, same features.</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="ListParagraph"/></w:pPr><w:r><w:t xml:space="preserve">â¢ </w:t></w:r><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve">Repeatability study:</w:t></w:r>
+<w:r><w:t xml:space="preserve"> same operator clamps and unclamps repeatedly; variation in hole position across re-clamps indicates location repeatability. Optionally extend to multiple operators (reproducibility).</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="ListParagraph"/></w:pPr><w:r><w:t xml:space="preserve">â¢ </w:t></w:r><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve">Acceptance criteria:</w:t></w:r>
+<w:r><w:t xml:space="preserve"> defined before testing, from drawing tolerance and capability targets (e.g. position deviation capability vs tolerance): ACTUAL COMPANY DATA REQUIRED – drawing tolerance].</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="ListParagraph"/></w:pPr><w:r><w:t xml:space="preserve">â¢ </w:t></w:r><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve">Results table:</w:t></w:r>
+<w:r><w:t xml:space="preserve"> see the comparison template below; populated only with genuine records.</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="Heading2"/></w:pPr><w:r><w:t xml:space="preserve">10. Before-and-After Comparison Template</w:t></w:r>
+</w:p>
+<w:tbl><w:tblPr><w:tblStyle w:val="TableGrid"/><w:tblW w:w="5000" w:type="pct"/></w:tblPr>
+<w:tr><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve"> Metric </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve"> Before fixture </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve"> After fixture </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve"> Change </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve"> Data source </w:t></w:r></w:p></w:tc></w:tr>
+<w:tr><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> Hole-position requirement (from drawing) </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> [ACTUAL COMPANY DATA REQUIRED] </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> (same) </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> – </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> Drawing </w:t></w:r></w:p></w:tc></w:tr>
+<w:tr><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> Mean hole-position deviation </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> [ACTUAL COMPANY DATA REQUIRED] </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> [ACTUAL COMPANY DATA REQUIRED] </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> Not calculated </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> Inspection records </w:t></w:r></w:p></w:tc></w:tr>
+<w:tr><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> Number of inspected components </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> [ACTUAL COMPANY DATA REQUIRED] </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> [ACTUAL COMPANY DATA REQUIRED] </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> – </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> Inspection records </w:t></w:r></w:p></w:tc></w:tr>
+<w:tr><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> Rejection quantity </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> [ACTUAL COMPANY DATA REQUIRED] </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> [ACTUAL COMPANY DATA REQUIRED] </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> Not calculated </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> QC records </w:t></w:r></w:p></w:tc></w:tr>
+<w:tr><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> Rework quantity </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> [ACTUAL COMPANY DATA REQUIRED] </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> [ACTUAL COMPANY DATA REQUIRED] </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> Not calculated </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> Production records </w:t></w:r></w:p></w:tc></w:tr>
+<w:tr><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> Set-up time per component </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> [ACTUAL COMPANY DATA REQUIRED] </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> [ACTUAL COMPANY DATA REQUIRED] </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> Not calculated </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> Time study </w:t></w:r></w:p></w:tc></w:tr>
+<w:tr><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> Repeatability observation (spread over re-clamps) </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> [ACTUAL COMPANY DATA REQUIRED] </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> [ACTUAL COMPANY DATA REQUIRED] </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> Not calculated </w:t></w:r></w:p></w:tc><w:tc><w:tcPr><w:tcW w:w="0" w:type="auto"/></w:tcPr><w:p><w:r><w:t xml:space="preserve"> Re-clamp study </w:t></w:r></w:p></w:tc></w:tr>
+</w:tbl><w:p/>
+<w:p><w:pPr><w:pStyle w:val="Normal"/></w:pPr><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve">No improvement claims are made in this report.</w:t></w:r>
+<w:r><w:t xml:space="preserve"> Percentages may only be computed from the completed table.</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="Heading2"/></w:pPr><w:r><w:t xml:space="preserve">11. Contribution Statement and Evidence Gaps</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="Normal"/></w:pPr><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve">My contribution (individual):</w:t></w:r>
+<w:r><w:t xml:space="preserve"> participation in remote technical discussions identifying the failure mechanism; preparation of the failure-mode chain, the functional breakdown of the fixture concept (clamping / location / support / tool relationship), the pneumatic force and fail-safe considerations, the risk-assessment structure and the validation methodology. The conceptual diagrams in this report are original explanatory illustrations prepared by me and are labelled as such.</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="Normal"/></w:pPr><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve">Collaboration with company personnel:</w:t></w:r>
+<w:r><w:t xml:space="preserve"> fixture design detailing, fabrication, installation, operation and all measurements were performed by VES Groups personnel: REQUIRES CONFIRMATION FROM VES GROUPS].</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="Normal"/></w:pPr><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve">Remaining evidence gaps:</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="ListParagraph"/></w:pPr><w:r><w:t xml:space="preserve">â¢ </w:t></w:r><w:r><w:t xml:space="preserve">Baseline and post-implementation deviation, rejection, rework and time data: ACTUAL COMPANY DATA REQUIRED].</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="ListParagraph"/></w:pPr><w:r><w:t xml:space="preserve">â¢ </w:t></w:r><w:r><w:t xml:space="preserve">Fixture drawing or photographs released by the company for the record: REQUIRES CONFIRMATION FROM VES GROUPS].</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="ListParagraph"/></w:pPr><w:r><w:t xml:space="preserve">â¢ </w:t></w:r><w:r><w:t xml:space="preserve">Confirmation of implementation dates and responsible personnel: REQUIRES CONFIRMATION FROM VES GROUPS].</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="ListParagraph"/></w:pPr><w:r><w:t xml:space="preserve">â¢ </w:t></w:r><w:r><w:t xml:space="preserve">Completed risk assessment and validation results: ACTUAL COMPANY DATA REQUIRED].</w:t></w:r>
+</w:p>

@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<?mso-application progid="Word.Document"?>
+<w:wordDocument xmlns:w="http://schemas.microsoft.com/office/word/2003/wordml" xml:space="preserve">
+<w:styles>
+<w:style w:type="paragraph" w:styleId="Normal" w:default="on"><w:name w:val="Normal"/><w:pPr><w:spacing w:after="120"/></w:pPr><w:rPr><w:rFonts w:ascii="Calibri" w:h-ansi="Calibri"/><w:sz w:val="22"/></w:rPr></w:style>
+<w:style w:type="paragraph" w:styleId="Title"><w:name w:val="Title"/><w:pPr><w:spacing w:after="240"/></w:pPr><w:rPr><w:b/><w:sz w:val="52"/></w:rPr></w:style>
+<w:style w:type="paragraph" w:styleId="Heading1"><w:name w:val="heading 1"/><w:pPr><w:keepNext/><w:spacing w:before="280" w:after="140"/><w:outlineLvl w:val="0"/></w:pPr><w:rPr><w:b/><w:sz w:val="34"/></w:rPr></w:style>
+<w:style w:type="paragraph" w:styleId="Heading2"><w:name w:val="heading 2"/><w:pPr><w:keepNext/><w:spacing w:before="220" w:after="120"/><w:outlineLvl w:val="1"/></w:pPr><w:rPr><w:b/><w:sz w:val="28"/></w:rPr></w:style>
+<w:style w:type="paragraph" w:styleId="Heading3"><w:name w:val="heading 3"/><w:pPr><w:keepNext/><w:spacing w:before="180" w:after="100"/><w:outlineLvl w:val="2"/></w:pPr><w:rPr><w:b/><w:i/><w:sz w:val="24"/></w:rPr></w:style>
+<w:style w:type="paragraph" w:styleId="ListParagraph"><w:name w:val="List Paragraph"/><w:pPr><w:ind w:left="360"/><w:spacing w:after="80"/></w:pPr><w:rPr><w:rFonts w:ascii="Calibri" w:h-ansi="Calibri"/><w:sz w:val="22"/></w:rPr></w:style>
+<w:style w:type="paragraph" w:styleId="Quote"><w:name w:val="Quote"/><w:pPr><w:ind w:left="480"/><w:spacing w:after="120"/></w:pPr><w:rPr><w:i/><w:sz w:val="22"/></w:rPr></w:style>
+<w:style w:type="paragraph" w:styleId="DiagramNote"><w:name w:val="Diagram Note"/><w:pPr><w:ind w:left="240"/><w:spacing w:before="80" w:after="160"/></w:pPr><w:rPr><w:i/><w:color w:val="555555"/><w:sz w:val="20"/></w:rPr></w:style>
+<w:style w:type="table" w:styleId="TableGrid"><w:name w:val="Table Grid"/><w:tblPr><w:tblBorders><w:top w:val="single" w:sz="4" w:color="999999"/><w:left w:val="single" w:sz="4" w:color="999999"/><w:bottom w:val="single" w:sz="4" w:color="999999"/><w:right w:val="single" w:sz="4" w:color="999999"/><w:insideH w:val="single" w:sz="4" w:color="999999"/><w:insideV w:val="single" w:sz="4" w:color="999999"/></w:tblBorders></w:tblPr></w:style>
+</w:styles>
+<w:body>
+<w:p><w:pPr><w:pStyle w:val="Normal"/></w:pPr><w:r><w:t xml:space="preserve">name: "ves-executive-summary"</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="Normal"/></w:pPr><w:r><w:t xml:space="preserve">title: "One-Page Executive Summary – Engineering Innovation Portfolio 2026"</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="Normal"/></w:pPr><w:r><w:t xml:space="preserve">type: "text/markdown"</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="Heading1"/></w:pPr><w:r><w:t xml:space="preserve">Executive Summary (One Page)</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="Normal"/></w:pPr><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve">Engineering Innovation Portfolio – Remote Industrial Engineering Collaboration, 2026</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="Normal"/></w:pPr><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve">Vimal Shingala</w:t></w:r>
+<w:r><w:t xml:space="preserve"> – MSc Automotive Engineering (Distinction) | AMIMechE | Six Sigma Green Belt</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="Normal"/></w:pPr><w:r><w:t xml:space="preserve">Collaborating organisation: </w:t></w:r>
+<w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve">Virrudheeswara Engineering Services (VES Groups), Tamil Nadu, India</w:t></w:r>
+<w:r><w:t xml:space="preserve"> (https://www.vesgroups.com/)</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="Normal"/></w:pPr><w:r><w:t xml:space="preserve">Status: DRAFT FOR COMPANY VERIFICATION – REQUIRES CONFIRMATION FROM VES GROUPS]</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="Normal"/></w:pPr><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve">Engagement.</w:t></w:r>
+<w:r><w:t xml:space="preserve"> During 2026, VES Groups contacted me regarding manufacturing-related technical problems. I worked remotely from the UK through video-call meetings, contributing to problem investigations and the development of engineering solutions, which the company subsequently implemented. This was a </w:t></w:r>
+<w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve">remote industrial engineering collaboration</w:t></w:r>
+<w:r><w:t xml:space="preserve">, not an employment, formal consultancy, project-directorship or sole-leadership role.</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="Normal"/></w:pPr><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve">Three engineering problems investigated.</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="ListParagraph"/></w:pPr><w:r><w:t xml:space="preserve">1. </w:t></w:r><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve">Coating thickness variation – thrust bearing MG material.</w:t></w:r>
+<w:r><w:t xml:space="preserve"> Applied DMAIC to structure the root-cause investigation and fishbone (Ishikawa) analysis to structure candidate causes with company personnel; prepared the measurement-location scheme, Gauge R&amp;R recommendation, monitoring and CAPA structures, and a validation plan. Implementation status and results: REQUIRES CONFIRMATION FROM VES GROUPS] / ACTUAL COMPANY DATA REQUIRED].</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="ListParagraph"/></w:pPr><w:r><w:t xml:space="preserve">2. </w:t></w:r><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve">Drilling accuracy – pneumatic jack and guide pin fixture.</w:t></w:r>
+<w:r><w:t xml:space="preserve"> Developed the engineering reasoning for a pneumatic jack providing controlled clamping force, guide pins providing repeatable location and alignment, a stable fixture structure, and a maintained tool–component relationship; prepared risk-assessment and validation methodology and original labelled conceptual diagrams. Implemented by the company: REQUIRES CONFIRMATION FROM VES GROUPS]. Verified results: ACTUAL COMPANY DATA REQUIRED].</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="ListParagraph"/></w:pPr><w:r><w:t xml:space="preserve">3. </w:t></w:r><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve">Casting porosity – cast-iron components from VR Foundries (Dies 11–14).</w:t></w:r>
+<w:r><w:t xml:space="preserve"> Structured a die-wise investigation with defect classification, fishbone analysis, 8D template for the supplier, traceability matrix and process-control recommendations. Supplier root causes and verification: ACTUAL COMPANY DATA REQUIRED].</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="Normal"/></w:pPr><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve">My contribution.</w:t></w:r>
+<w:r><w:t xml:space="preserve"> Problem structuring, root-cause methodology, measurement and data design, engineering solution development, validation logic and risk assessment. All process knowledge, data, fabrication, implementation and verification were performed by company personnel – contributions are individually and jointly attributed throughout.</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="Normal"/></w:pPr><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve">Evidence discipline.</w:t></w:r>
+<w:r><w:t xml:space="preserve"> No historical data is invented; no improvement percentages are claimed without baseline and post-implementation records; every diagram is labelled illustrative; proposed validation is never presented as completed. Placeholders (ACTUAL COMPANY DATA REQUIRED], REQUIRES CONFIRMATION FROM VES GROUPS]) remain until genuine company records are supplied and confirmed via templates A–E.</w:t></w:r>
+</w:p>
+<w:p><w:pPr><w:pStyle w:val="Normal"/></w:pPr><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve">Honest positioning.</w:t></w:r>
+<w:r><w:t xml:space="preserve"> This is industrial engineering improvement using established methods, not original research, and it is not claimed to satisfy the RAEng research-experience requirement on its own. It demonstrates engineering capability, methodological rigour, cross-organisational collaboration, and potential for further contribution to UK engineering and manufacturing.</w:t></w:r>
+</w:p>
+</w:body></w:wordDocument>
